@@ -1,0 +1,26 @@
+[project]
+name = "course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Yash6163", email = "yashmailtotrade@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.0",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.11",
+    "langchain-openapi>=0.1.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+course = "course:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
