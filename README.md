@@ -34,8 +34,8 @@ My goal is not just to learn how to use existing AI frameworks or API keys, but 
 
 | Module | Topics | Status |
 |:---:|---|:---:|
-| 01 | LangChain |  In Progress |
-| 02 | LangGraph | ⬜ Upcoming |
+| 01 | LangChain |  Completed |
+| 02 | LangGraph | In Progress |
 | 03 | Retrieval-Augmented Generation (RAG) | ⬜ Upcoming |
 | 04 | Vectorless RAG | ⬜ Upcoming |
 | 05 | Deep Agents | ⬜ Upcoming |
